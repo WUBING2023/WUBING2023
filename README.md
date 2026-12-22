@@ -3,7 +3,7 @@
     <source media="(max-width: 740px) and (prefers-color-scheme: dark)" srcset="./ink-mobile-dark.avif">
     <source media="(max-width: 740px)" srcset="./ink-mobile.avif">
     <source media="(prefers-color-scheme: dark)" srcset="./ink-dark.avif">
-    <img src="./ink.avif" width="100%" alt="Bin Wu · AI for Biology. A silver cell divides. The view follows one daughter cell as the cycle begins again.">
+    <img src="./ink.avif" width="100%" alt="Bin Wu · AI for Science. A silver cell divides as its particles turn into 0s and 1s, then the DNA letters A, C, T and G, and back into silver particles.">
   </picture>
 </a>
 
