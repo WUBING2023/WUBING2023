@@ -1,9 +1,9 @@
 <a href="https://wubing2023.github.io/#work">
   <picture>
-    <source media="(max-width: 740px) and (prefers-color-scheme: dark)" srcset="./ink-mobile-dark.gif">
-    <source media="(max-width: 740px)" srcset="./ink-mobile.gif">
-    <source media="(prefers-color-scheme: dark)" srcset="./ink-dark.gif">
-    <img src="./ink.gif" width="100%" alt="Bin Wu · AI for Biology. A signal travels from the dot of the i to a cell membrane. Inside the cell, a wave resolves into the RNA letters A, C, U and G.">
+    <source media="(max-width: 740px) and (prefers-color-scheme: dark)" srcset="./ink-mobile-dark.avif">
+    <source media="(max-width: 740px)" srcset="./ink-mobile.avif">
+    <source media="(prefers-color-scheme: dark)" srcset="./ink-dark.avif">
+    <img src="./ink.avif" width="100%" alt="Bin Wu · AI for Biology. A silver cell divides. The view follows one daughter cell as the cycle begins again.">
   </picture>
 </a>
 
